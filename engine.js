@@ -28,7 +28,7 @@ import { buildView, topEnergy } from './distributions.js';
 
 export const ORIGIN = 'https://yamc-data.xsplot.com';
 /// The release `format_version`s this page can read.
-export const SUPPORTED_FORMAT_VERSIONS = Object.freeze([2]);
+export const SUPPORTED_FORMAT_VERSIONS = Object.freeze([3]);
 const KNOWN_LIBRARIES = new Set(LIBRARIES.map((l) => l.id));
 /// The 8-byte Arrow end-of-stream marker.
 const EOS = new Uint8Array([0xff, 0xff, 0xff, 0xff, 0, 0, 0, 0]);
